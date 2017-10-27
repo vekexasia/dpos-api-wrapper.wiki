@@ -1,6 +1,18 @@
-# Welcome to the dpos-api-wrapper wiki!
-
 # Introduction
+
+This library is meant for js developers who needs to query the DPoS blockchain public informations through APIs. 
+
+**Table of contents**
+
+* [Callbacks vs promises](#callbacks-vs-promises)
+* [Error handling](#error-handling)
+* [TypeScript Support](#typescript-support)
+* [Examples](#examples)
+  * [Account Queries](#accounts-module)
+  * [Block Queries](#blocks)
+  * [Transaction Queries](#transactions)
+* [The Transport API](#transport-api)
+
 
 ## Callbacks vs Promises
 
@@ -20,9 +32,7 @@ Here is a **non exhaustive** set of examples.
 
 ## Accounts module
 
-Access the accounts module by calling `.accounts`
-
-The module jsdoc is defined [here](https://vekexasia.github.io/dpos-api-wrapper/interfaces/accountsapi.html).
+Access the accounts module by calling `.accounts`. All the methods and are described [here](https://vekexasia.github.io/dpos-api-wrapper/interfaces/accountsapi.html).
 
 ### Example: Get account information by address
 
@@ -72,7 +82,7 @@ dposAPI.accounts.getDelegates(myAddress)
 
 ## Blocks 
 
-The blocks submodule is accessible by calling `.blocks`
+The blocks submodule is accessible by calling `.blocks`. All the methods and are described [here](https://vekexasia.github.io/dpos-api-wrapper/interfaces/blocksapi.html).
 
 ### Example: Get the last 10 blocks
 
@@ -107,7 +117,7 @@ dposAPI.blocks.getReward(blockID)
 
 ## Transactions
 
-The transactions submodule is accessible by calling `.transactions`
+The transactions submodule is accessible by calling `.transactions`. All the methods and are described [here](https://vekexasia.github.io/dpos-api-wrapper/interfaces/transactionsapi.html).
 
 ### Example: Get a specific transaction info by id
 
